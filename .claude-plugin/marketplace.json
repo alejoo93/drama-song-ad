@@ -1,0 +1,13 @@
+{
+  "name": "drama-song-ad",
+  "owner": {
+    "name": "alejoo93"
+  },
+  "plugins": [
+    {
+      "name": "drama-song-ad",
+      "source": "./",
+      "description": "Crea un anuncio cantado de 7 a 10 minutos: historia, letra, canción, imágenes, clips y montaje."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "drama-song-ad",
+  "version": "1.0.0",
+  "description": "Crea un anuncio cantado de 7 a 10 minutos: historia, letra, canción, imágenes, clips y montaje.",
+  "author": {
+    "name": "Maxfusion AI s.r.o"
+  },
+  "homepage": "https://github.com/holy-templar/drama-song-ad",
+  "license": "MIT"
+}
